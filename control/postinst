@@ -1,0 +1,5 @@
+#!/bin/sh
+[ -z "$IPKG_INSTROOT" ] || exit 0
+rm -f /tmp/luci-indexcache*
+echo 'Run /etc/init.d/rpcd restart over SSH and sign in to LuCI again.'
+exit 0

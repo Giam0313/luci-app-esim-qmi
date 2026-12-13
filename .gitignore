@@ -1,0 +1,5 @@
+/root/usr/share/esim801/download
+/*.ipk
+__pycache__/
+*.log
+.env

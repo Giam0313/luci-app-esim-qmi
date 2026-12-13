@@ -1,0 +1,12 @@
+# github.com/damonto/euicc-go v1.2.0
+## explicit; go 1.26.3
+github.com/damonto/euicc-go/bertlv
+github.com/damonto/euicc-go/bertlv/primitive
+github.com/damonto/euicc-go/driver
+github.com/damonto/euicc-go/http
+github.com/damonto/euicc-go/http/rootci
+github.com/damonto/euicc-go/lpa
+github.com/damonto/euicc-go/v2
+# github.com/damonto/wwan-go v0.0.1
+## explicit; go 1.26.3
+github.com/damonto/wwan-go/apdu

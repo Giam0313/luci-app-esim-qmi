@@ -40,3 +40,7 @@ sh build.sh
 ```
 
 第三方组件包括 euicc-go、wwan-go 和 jsQR，详见[许可文件](root/usr/share/esim801/licenses)。
+
+## License
+
+Original project code and documentation are licensed under the [MIT License](LICENSE). Third-party components retain their respective licenses; see [bundled license notices](root/usr/share/esim801/licenses) and the vendored dependency license files. This license does not replace third-party terms.
